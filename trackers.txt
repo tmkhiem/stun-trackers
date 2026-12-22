@@ -17,6 +17,7 @@ tracker.corpscorp.online:80
 tracker.dler.org:6969
 tracker.edkj.club:6969
 tracker.gmi.gd:6969
+tracker.iperson.xyz:6969
 tracker.ixuexi.click:6969
 tracker.nyaa.net:6969
 tracker.opentrackr.org:1337
