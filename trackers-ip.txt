@@ -1,4 +1,5 @@
 admin.52ywp.com:6969:
+60.172.236.18:6969
 archive.torrentonline.cc:42069:
 bittorrent-tracker.e-n-c-r-y-p-t.net:1337:
 193.218.118.90:1337
@@ -35,7 +36,6 @@ tr4ck3r.duckdns.org:6969:
 192.99.100.68:6969
 tracker-udp.gbitt.info:80:
 tracker.23794.top:6969:
-123.245.62.58:6969
 123.245.62.40:6969
 tracker.bittor.pw:1337:
 34.66.57.33:1337
@@ -82,7 +82,6 @@ tracker.t-rb.org:6969:
 tracker.theoks.net:6969:
 209.141.59.16:6969
 tracker.torrent.eu.org:451:
-89.234.156.205:451
 91.216.110.53:451
 tracker.torrents.observer:80:
 178.239.19.29:80
@@ -90,7 +89,7 @@ tracker.tryhackx.org:6969:
 135.125.236.64:6969
 tracker.wildkat.net:6969:
 tracker2.dler.org:80:
+211.75.205.188:80
 211.75.210.221:80
 211.75.205.187:80
-211.75.205.188:80
 whybother.torrentonline.cc:42069:
