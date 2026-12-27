@@ -18,7 +18,6 @@ open.ftorrent.com:443:
 open.stealth.si:80:
 151.242.104.187:80
 open.tracker.cl:1337:
-138.186.10.167:1337
 opentracker.lain.moscow:6969:
 46.188.15.49:6969
 retracker01-msk-virt.corbina.net:80:
@@ -36,6 +35,7 @@ tracker-udp.gbitt.info:80:
 tracker.bittor.pw:1337:
 34.66.57.33:1337
 tracker.bluefrog.pw:2710:
+45.138.16.128:2710
 tracker.bunk.im:6969:
 89.149.242.167:6969
 tracker.cn.nyaa.net:6969:
@@ -43,8 +43,9 @@ tracker.cn.nyaa.net:6969:
 tracker.corpscorp.online:80:
 34.66.57.33:80
 tracker.dler.org:6969:
-211.75.210.221:6969
 211.75.205.188:6969
+211.75.205.187:6969
+211.75.210.221:6969
 tracker.ducks.party:1984:
 tracker.edkj.club:6969:
 85.17.12.232:6969
@@ -75,9 +76,10 @@ tracker.startwork.cv:1337:
 tracker.t-rb.org:6969:
 85.17.12.232:6969
 tracker.theoks.net:6969:
+209.141.59.16:6969
 tracker.torrent.eu.org:451:
-91.216.110.53:451
 89.234.156.205:451
+91.216.110.53:451
 tracker.torrents.observer:80:
 178.239.19.29:80
 tracker.tryhackx.org:6969:
@@ -86,4 +88,5 @@ tracker.wildkat.net:6969:
 tracker2.dler.org:80:
 211.75.210.221:80
 211.75.205.188:80
+211.75.205.187:80
 whybother.torrentonline.cc:42069:
