@@ -4,11 +4,14 @@ kolankoalastree.newtrackon.co.nz:1337
 martin-gebhardt.eu:25
 ns575949.ip-51-222-82.net:6969
 open.stealth.si:80
+open.tracker.cl:1337
 opentracker.lain.moscow:6969
-retracker01-msk-virt.corbina.net:80
 seedpeer.net:6969
+t.overflow.biz:6969
 tr4ck3r.duckdns.org:6969
+tracker.2550505.my:6969
 tracker.bittor.pw:1337
+tracker.bluefrog.pw:2710
 tracker.bunk.im:6969
 tracker.cn.nyaa.net:6969
 tracker.corpscorp.online:80
